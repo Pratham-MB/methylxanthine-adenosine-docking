@@ -1,0 +1,7 @@
+ffmpeg.exe
+vina.exe
+vina_split.exe
+*.pse
+__pycache__/
+*.pyc
+06_visuals/movies/H2_Cinematic_HD30.mp4

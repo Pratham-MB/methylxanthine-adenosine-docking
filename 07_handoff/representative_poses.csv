@@ -1,0 +1,9 @@
+receptor,compound,representative_seed,representative_score,mean_score,sd,n_seeds,pose_file,sdf_file
+A1,caffeine,6,-5.501,-5.5031,0.009,10,A1_caffeine.pdbqt,A1_caffeine.sdf
+A1,theophylline,7,-5.361,-5.3673,0.0219,10,A1_theophylline.pdbqt,A1_theophylline.sdf
+A1,theobromine,7,-5.441,-5.442,0.0114,10,A1_theobromine.pdbqt,A1_theobromine.sdf
+A1,paraxanthine,9,-5.614,-5.6149,0.006,10,A1_paraxanthine.pdbqt,A1_paraxanthine.sdf
+A2A,caffeine,9,-5.789,-5.7887,0.0083,10,A2A_caffeine.pdbqt,A2A_caffeine.sdf
+A2A,theophylline,6,-5.418,-5.4214,0.0228,10,A2A_theophylline.pdbqt,A2A_theophylline.sdf
+A2A,theobromine,4,-5.685,-5.6809,0.0116,10,A2A_theobromine.pdbqt,A2A_theobromine.sdf
+A2A,paraxanthine,9,-5.534,-5.5334,0.0074,10,A2A_paraxanthine.pdbqt,A2A_paraxanthine.sdf

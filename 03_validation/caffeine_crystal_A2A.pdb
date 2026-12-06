@@ -1,0 +1,30 @@
+CRYST1   39.442  179.870  139.640  90.00  90.00  90.00 C 2 2 21      8
+HETATM    1  N1 ACFF A2401       5.811   1.845  -8.739  0.55 20.85      C    N  
+HETATM    2  C2 ACFF A2401       7.163   1.479  -8.506  0.55 21.13      C    C  
+HETATM    3  N3 ACFF A2401       7.971   0.988  -9.586  0.55 20.50      C    N  
+HETATM    4  C4 ACFF A2401       7.408   0.862 -10.925  0.55 22.40      C    C  
+HETATM    5  C5 ACFF A2401       6.112   1.208 -11.160  0.55 22.20      C    C  
+HETATM    6  C6 ACFF A2401       5.263   1.724 -10.022  0.55 20.74      C    C  
+HETATM    7  N7 ACFF A2401       5.860   0.988 -12.492  0.55 22.34      C    N  
+HETATM    8  C8 ACFF A2401       6.999   0.511 -13.063  0.55 23.24      C    C  
+HETATM    9  N9 ACFF A2401       7.955   0.429 -12.102  0.55 22.77      C    N  
+HETATM   10  C10ACFF A2401       5.012   2.334  -7.665  0.55 17.12      C    C  
+HETATM   11  O11ACFF A2401       7.640   1.584  -7.394  0.55 19.79      C    O  
+HETATM   12  C12ACFF A2401       9.327   0.623  -9.346  0.55 19.76      C    C  
+HETATM   13  O13ACFF A2401       4.105   2.040 -10.208  0.55 22.49      C    O  
+HETATM   14  C14ACFF A2401       4.632   1.211 -13.180  0.55 21.81      C    C  
+CONECT    1    2    6   10
+CONECT    2    1    3   11
+CONECT    3    2    4   12
+CONECT    4    3    5    9
+CONECT    5    4    6    7
+CONECT    6    1    5   13
+CONECT    7    5    8   14
+CONECT    8    7    9
+CONECT    9    4    8
+CONECT   10    1
+CONECT   11    2
+CONECT   12    3
+CONECT   13    6
+CONECT   14    7
+END

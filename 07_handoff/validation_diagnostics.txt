@@ -1,0 +1,53 @@
+Receptor alignment RMSD (5MZP onto AlphaFold A2A): 0.396 A
+
+redock       14 heavy atoms
+crystal_A    14 heavy atoms
+crystal_B    14 heavy atoms
+
+==============================================================
+COMPARISON AGAINST EACH CRYSTAL ORIENTATION
+==============================================================
+
+crystal_A
+  rms_cur (matchmaker=4)       3.602 A
+  Centroid separation          0.349 A
+  Ring-plane angle             6.2 deg
+  Shape overlap (nearest-atom) 0.618 A
+  Worst unmatched atom         1.497 A
+
+crystal_B
+  rms_cur (matchmaker=4)       3.194 A
+  Centroid separation          0.501 A
+  Ring-plane angle             7.6 deg
+  Shape overlap (nearest-atom) 0.649 A
+  Worst unmatched atom         1.530 A
+
+==============================================================
+THE TWO CRYSTAL ORIENTATIONS COMPARED WITH EACH OTHER
+==============================================================
+
+  Centroid separation          0.174 A
+  Ring-plane angle             3.2 deg
+  Shape overlap (nearest-atom) 0.652 A
+  rms_cur (matchmaker=4)       3.382 A
+
+  This is the reference scale. Two orientations that the
+  crystallographers consider the SAME binding mode give the
+  numbers above. Judge your docked pose against these, not
+  against the generic 2 A rule.
+
+==============================================================
+POCKET CONTACTS (does the pose make the right interactions?)
+==============================================================
+
+redock
+  atoms of ASN253 within 4.5 A: 3
+  atoms of PHE168 within 4.5 A: 7
+
+crystal_A
+  atoms of ASN253 within 4.5 A: 3
+  atoms of PHE168 within 4.5 A: 7
+
+crystal_B
+  atoms of ASN253 within 4.5 A: 3
+  atoms of PHE168 within 4.5 A: 7

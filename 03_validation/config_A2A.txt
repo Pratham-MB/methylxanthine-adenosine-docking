@@ -1,0 +1,9 @@
+receptor = 01_receptors/A2A_AF.pdbqt
+center_x = 6.507
+center_y = 1.288
+center_z = -10.266
+size_x = 20
+size_y = 20
+size_z = 20
+exhaustiveness = 16
+num_modes = 9

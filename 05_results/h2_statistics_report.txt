@@ -1,0 +1,112 @@
+====================================================================
+DESCRIPTIVE STATISTICS
+====================================================================
+                        n   mean     sd    min    max  median  range
+receptor compound                                                   
+A1       caffeine      10 -5.503  0.009 -5.517 -5.490  -5.502  0.027
+         theophylline  10 -5.367  0.022 -5.402 -5.335  -5.364  0.067
+         theobromine   10 -5.442  0.011 -5.462 -5.420  -5.444  0.042
+         paraxanthine  10 -5.615  0.006 -5.628 -5.604  -5.614  0.024
+A2A      caffeine      10 -5.789  0.008 -5.801 -5.777  -5.790  0.024
+         theophylline  10 -5.421  0.023 -5.451 -5.391  -5.426  0.060
+         theobromine   10 -5.681  0.012 -5.695 -5.662  -5.685  0.033
+         paraxanthine  10 -5.533  0.007 -5.549 -5.521  -5.534  0.028
+
+====================================================================
+RECEPTOR: A1
+====================================================================
+
+Ranking (most negative = best predicted binding):
+  1. paraxanthine   -5.615 kcal/mol
+  2. caffeine       -5.503 kcal/mol
+  3. theobromine    -5.442 kcal/mol
+  4. theophylline   -5.367 kcal/mol
+
+  Spread best to worst: 0.248 kcal/mol
+  Mean within-compound SD: 0.012 kcal/mol
+  Signal-to-noise ratio:   20.5x
+
+Normality (Shapiro-Wilk, p > 0.05 means normal):
+  caffeine      W=0.950  p=0.6726  normal
+  theophylline  W=0.968  p=0.8711  normal
+  theobromine   W=0.974  p=0.9225  normal
+  paraxanthine  W=0.900  p=0.2202  normal
+
+Equal variances (Levene): p=0.0036  NOT equal
+
+Main test:
+  One-way ANOVA:   F=600.62   p=8.723e-31
+  Kruskal-Wallis:  H=36.60   p=5.603e-08
+
+  Primary test used: Kruskal-Wallis (assumptions not fully met)
+  Effect size (eta squared): 0.980
+
+Pairwise comparisons (Mann-Whitney, Bonferroni corrected):
+  caffeine      vs theophylline  diff= -0.136  p_adj=0.0011  significant  below threshold
+  caffeine      vs theobromine   diff= -0.061  p_adj=0.0011  significant  below threshold
+  caffeine      vs paraxanthine  diff=  0.112  p_adj=0.0011  significant  below threshold
+  theophylline  vs theobromine   diff=  0.075  p_adj=0.0011  significant  below threshold
+  theophylline  vs paraxanthine  diff=  0.248  p_adj=0.0011  significant  below threshold
+  theobromine   vs paraxanthine  diff=  0.173  p_adj=0.0011  significant  below threshold
+
+Verdict for this receptor:
+  Statistically, the four compounds do NOT all score the same (p = 5.603e-08).
+  However the spread (0.248) is below the 0.5 kcal/mol threshold, so the differences are small relative to the typical error of the scoring function.
+
+====================================================================
+RECEPTOR: A2A
+====================================================================
+
+Ranking (most negative = best predicted binding):
+  1. caffeine       -5.789 kcal/mol
+  2. theobromine    -5.681 kcal/mol
+  3. paraxanthine   -5.533 kcal/mol
+  4. theophylline   -5.421 kcal/mol
+
+  Spread best to worst: 0.367 kcal/mol
+  Mean within-compound SD: 0.013 kcal/mol
+  Signal-to-noise ratio:   29.4x
+
+Normality (Shapiro-Wilk, p > 0.05 means normal):
+  caffeine      W=0.951  p=0.6767  normal
+  theophylline  W=0.877  p=0.1198  normal
+  theobromine   W=0.892  p=0.1777  normal
+  paraxanthine  W=0.935  p=0.4942  normal
+
+Equal variances (Levene): p=0.0003  NOT equal
+
+Main test:
+  One-way ANOVA:   F=1344.50   p=5.356e-37
+  Kruskal-Wallis:  H=36.61   p=5.556e-08
+
+  Primary test used: Kruskal-Wallis (assumptions not fully met)
+  Effect size (eta squared): 0.991
+
+Pairwise comparisons (Mann-Whitney, Bonferroni corrected):
+  caffeine      vs theophylline  diff= -0.367  p_adj=0.0011  significant  below threshold
+  caffeine      vs theobromine   diff= -0.108  p_adj=0.0011  significant  below threshold
+  caffeine      vs paraxanthine  diff= -0.255  p_adj=0.0011  significant  below threshold
+  theophylline  vs theobromine   diff=  0.259  p_adj=0.0011  significant  below threshold
+  theophylline  vs paraxanthine  diff=  0.112  p_adj=0.0011  significant  below threshold
+  theobromine   vs paraxanthine  diff= -0.147  p_adj=0.0011  significant  below threshold
+
+Verdict for this receptor:
+  Statistically, the four compounds do NOT all score the same (p = 5.556e-08).
+  However the spread (0.367) is below the 0.5 kcal/mol threshold, so the differences are small relative to the typical error of the scoring function.
+
+====================================================================
+CROSS-RECEPTOR COMPARISON (relevant to H3)
+====================================================================
+
+  Best at A1  : paraxanthine (-5.615 kcal/mol)
+  Best at A2A : caffeine (-5.789 kcal/mol)
+
+  Per-compound preference (negative = prefers A2A):
+    caffeine      A1= -5.503  A2A= -5.789  diff= -0.286  prefers A2A
+    theophylline  A1= -5.367  A2A= -5.421  diff= -0.054  prefers A2A
+    theobromine   A1= -5.442  A2A= -5.681  diff= -0.239  prefers A2A
+    paraxanthine  A1= -5.615  A2A= -5.533  diff=  0.081  prefers A1
+
+Figures written to 06_visuals\images
+  h2_scores_barchart.png
+  h2_scores_boxplot.png
