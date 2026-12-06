@@ -7,8 +7,7 @@ human adenosine A1 and A2A receptors — with an interactive dashboard for explo
 overlap between any two — and every difference is smaller than the scoring function's own error.
 Different on paper, equivalent in practice.
 
-<!-- Replace with your Streamlit Community Cloud URL once deployed -->
-**Live dashboard:** _coming soon_
+**Live dashboard:** https://methylxanthine-adenosine-docking.streamlit.app
 
 ![The four methylxanthines](06_figures/fig_structures_light.png)
 
@@ -121,6 +120,9 @@ A Streamlit app for exploring the data directly. Seven tabs:
 - **Biology & figures** — what the score means physiologically, plus every figure in the project
 
 A threshold slider recomputes the whole page, as a sensitivity check.
+
+Hosted on Streamlit Community Cloud: **https://methylxanthine-adenosine-docking.streamlit.app**  
+The app sleeps after a week without visitors; the first load after that takes about thirty seconds to wake.
 
 ### Running it locally
 
